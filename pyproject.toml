@@ -1,0 +1,21 @@
+[project]
+name = "langchain-dev"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Blaze2595", email = "balajiblaze2595@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "dotenv>=0.9.9",
+    "langchain>=1.7.1",
+    "langchain-openai>=1.8.11",
+]
+
+[project.scripts]
+langchain-dev = "langchain_dev:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
